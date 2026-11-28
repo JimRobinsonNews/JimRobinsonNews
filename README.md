@@ -24,6 +24,9 @@ Tools built on high-resolution weather data for energy, retail, insurance, aviat
   https://github.com/JimRobinsonMeteomatics/outlook-map-creator-beta
 
 ### Community & personal builds
+- **Vectis Studio** — A hybrid between OBS and a TriCaster for the Mac. Preview/Program switching with cut, auto and T-bar, NDI in and out, keyers, video players, a real audio mixer with compressor and limiter, live weather graphics, lower thirds, window capture with audio, Zoom/Meet mix-minus, YouTube/Facebook streaming, recording, and an iPad control surface over Wi-Fi.
+  Repo and download: https://github.com/JimRobinsonNews/Vectis-Studio
+  ![Vectis Studio](https://raw.githubusercontent.com/JimRobinsonNews/Vectis-Studio/main/docs/screenshot.jpg)
 - **weather-map-broadcaster** — Weather map broadcasting experiments.
   https://github.com/JimRobinsonNews/weather-map-broadcaster
 
