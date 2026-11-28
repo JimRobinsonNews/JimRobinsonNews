@@ -16,6 +16,9 @@ Tools built on high-resolution weather data for energy, retail, insurance, aviat
   Original: https://github.com/JimRobinsonMeteomatics/BreakingWXAlerts
 - **RouteTrackingWithWeather / Meteomatics Route Planner** — Route weather planner sampling weather every 6–10 miles along a route, scored against your departure time and your own triggers.
   https://github.com/JimRobinsonMeteomatics/RouteTrackingWithWeather
+- **Meteomatics-Powered-Aviation-Tracking (Flight Conditions Console)** — Flight-impacting weather along an aircraft's trajectory at every flight level: turbulence, icing, convection, jet stream, head/tailwind, and contrail potential. Track a real flight by number, plan a route, and compare flight levels. Built on the Meteomatics trajectory API. Decision support only, not a certified aviation product.
+  Personal copy: https://github.com/JimRobinsonNews/Meteomatics-Powered-Aviation-Tracking
+  Original: https://github.com/JimRobinsonMeteomatics/Meteomatics-Powered-Aviation-Tracking
 - **wind-ramp-alerting-python** — Automated Python pipeline monitoring hub-height wind speeds to detect grid ramp risks for energy.
   https://github.com/JimRobinsonMeteomatics/wind-ramp-alerting-python
 - **ercot-solar-ramp-demo** — Demo for solar ramp risk in ERCOT.
