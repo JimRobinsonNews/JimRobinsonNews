@@ -12,7 +12,7 @@ I don't start with the tool. I start with the problem someone actually has, then
 Tools built on high-resolution weather data for energy, retail, insurance, aviation, and logistics decisions.
 
 - **BreakingWXAlerts** — Threshold-based weather alerting. Forecasts in, rules evaluated on a schedule, alerts out — with proof of delivery, acknowledgement, and escalation.
-  Personal copy: https://github.com/TravelingEast/BreakingWXAlerts
+  Personal copy: https://github.com/JimRobinsonNews/BreakingWXAlerts
   Original: https://github.com/JimRobinsonMeteomatics/BreakingWXAlerts
 - **RouteTrackingWithWeather / Meteomatics Route Planner** — Route weather planner sampling weather every 6–10 miles along a route, scored against your departure time and your own triggers.
   https://github.com/JimRobinsonMeteomatics/RouteTrackingWithWeather
@@ -25,9 +25,9 @@ Tools built on high-resolution weather data for energy, retail, insurance, aviat
 
 ### Community & personal builds
 - **FraternalCRM** — Email, text, and contact CRM for Masonic bodies. Built for a statewide body and its local valleys: campaigns, scheduling, consent rules built in, and delivery tracking.
-  https://github.com/TravelingEast/FraternalCRM
+  https://github.com/JimRobinsonNews/FraternalCRM
 - **weather-map-broadcaster** — Weather map broadcasting experiments.
-  https://github.com/TravelingEast/weather-map-broadcaster
+  https://github.com/JimRobinsonNews/weather-map-broadcaster
 
 ## How I work
 - Agent-built, human-directed: I scope, review, and ship — the agents do the typing
