@@ -24,8 +24,6 @@ Tools built on high-resolution weather data for energy, retail, insurance, aviat
   https://github.com/JimRobinsonMeteomatics/outlook-map-creator-beta
 
 ### Community & personal builds
-- **FraternalCRM** — Email, text, and contact CRM for Masonic bodies. Built for a statewide body and its local valleys: campaigns, scheduling, consent rules built in, and delivery tracking.
-  https://github.com/JimRobinsonNews/FraternalCRM
 - **weather-map-broadcaster** — Weather map broadcasting experiments.
   https://github.com/JimRobinsonNews/weather-map-broadcaster
 
