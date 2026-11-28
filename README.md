@@ -1,16 +1,43 @@
-## Hi there 👋
+# Jim Robinson
 
-<!--
-**TravelingEast/TravelingEast** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Atlanta, GA — building agentic tools that turn data into decisions**
 
-Here are some ideas to get you started:
+I'm a storyteller and operator who builds with AI agents every day. This is the hub for that work — professional and personal, in one place.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I don't start with the tool. I start with the problem someone actually has, then build the smallest thing that solves it, test it with real data, and keep only what works.
+
+## What I'm building
+
+### Weather intelligence — professional work
+Tools built on high-resolution weather data for energy, retail, insurance, aviation, and logistics decisions.
+
+- **BreakingWXAlerts** — Threshold-based weather alerting. Forecasts in, rules evaluated on a schedule, alerts out — with proof of delivery, acknowledgement, and escalation.
+  Personal copy: https://github.com/TravelingEast/BreakingWXAlerts
+  Original: https://github.com/JimRobinsonMeteomatics/BreakingWXAlerts
+- **RouteTrackingWithWeather / Meteomatics Route Planner** — Route weather planner sampling weather every 6–10 miles along a route, scored against your departure time and your own triggers.
+  https://github.com/JimRobinsonMeteomatics/RouteTrackingWithWeather
+- **wind-ramp-alerting-python** — Automated Python pipeline monitoring hub-height wind speeds to detect grid ramp risks for energy.
+  https://github.com/JimRobinsonMeteomatics/wind-ramp-alerting-python
+- **ercot-solar-ramp-demo** — Demo for solar ramp risk in ERCOT.
+  https://github.com/JimRobinsonMeteomatics/ercot-solar-ramp-demo
+- **outlook-map-creator-beta** — Draw simple polygons for forecast outlooks.
+  https://github.com/JimRobinsonMeteomatics/outlook-map-creator-beta
+
+### Community & personal builds
+- **FraternalCRM** — Email, text, and contact CRM for Masonic bodies. Built for a statewide body and its local valleys: campaigns, scheduling, consent rules built in, and delivery tracking.
+  https://github.com/TravelingEast/FraternalCRM
+- **weather-map-broadcaster** — Weather map broadcasting experiments.
+  https://github.com/TravelingEast/weather-map-broadcaster
+
+## How I work
+- Agent-built, human-directed: I scope, review, and ship — the agents do the typing
+- Demo mode first: synthetic data, no credentials needed, so anyone can see it work
+- Honest READMEs: what it does, how to run it, and known limits — in plain language
+- Imperial units for US work, always
+
+## Elsewhere
+- LinkedIn: https://www.linkedin.com/in/jimrobinsonnews
+- Work GitHub (earlier builds): https://github.com/JimRobinsonMeteomatics
+
+---
+*Repos marked as professional work were built in my role at Meteomatics and remain under that account's ownership — linked here as a portfolio. Personal builds are mine.*
