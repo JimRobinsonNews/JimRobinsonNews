@@ -33,6 +33,10 @@ Tools built on high-resolution weather data for energy, retail, insurance, aviat
 - **weather-map-broadcaster** — Weather map broadcasting experiments.
   https://github.com/JimRobinsonNews/weather-map-broadcaster
 
+## Contact Jim for upgraded weather
+
+Most of the weather projects here run on Meteomatics weather data. If you want upgraded, commercial-grade weather for your own product or operations, reach out to me directly: [my page on the Meteomatics experts site](https://www.meteomatics.com/en/experts/jim-robinson/?utm_source=github&utm_medium=profile-readme&utm_campaign=github-profile&utm_content=contact-jim). On that page, click **Expert Call** to get in touch.
+
 ## How I work
 - Agent-built, human-directed: I scope, review, and ship — the agents do the typing
 - Demo mode first: synthetic data, no credentials needed, so anyone can see it work
